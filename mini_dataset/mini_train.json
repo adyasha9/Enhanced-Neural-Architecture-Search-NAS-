@@ -1,0 +1,1856 @@
+[
+  {
+    "question_id": 262148000,
+    "image_id": "COCO_val2014_000000262148.jpg",
+    "question": "Where is he looking?",
+    "answer": "down"
+  },
+  {
+    "question_id": 262148001,
+    "image_id": "COCO_val2014_000000262148.jpg",
+    "question": "What are the people in the background doing?",
+    "answer": "watching"
+  },
+  {
+    "question_id": 262148002,
+    "image_id": "COCO_val2014_000000262148.jpg",
+    "question": "What is he on top of?",
+    "answer": "picnic table"
+  },
+  {
+    "question_id": 393225000,
+    "image_id": "COCO_val2014_000000393225.jpg",
+    "question": "What website copyrighted the picture?",
+    "answer": "foodiebakercom"
+  },
+  {
+    "question_id": 393225001,
+    "image_id": "COCO_val2014_000000393225.jpg",
+    "question": "Is this a creamy soup?",
+    "answer": "no"
+  },
+  {
+    "question_id": 393225002,
+    "image_id": "COCO_val2014_000000393225.jpg",
+    "question": "Is this rice noodle soup?",
+    "answer": "yes"
+  },
+  {
+    "question_id": 393225003,
+    "image_id": "COCO_val2014_000000393225.jpg",
+    "question": "What is to the right of the soup?",
+    "answer": "chopsticks"
+  },
+  {
+    "question_id": 393226000,
+    "image_id": "COCO_val2014_000000393226.jpg",
+    "question": "What is the man doing in the street?",
+    "answer": "walking"
+  },
+  {
+    "question_id": 393226001,
+    "image_id": "COCO_val2014_000000393226.jpg",
+    "question": "How many photo's can you see?",
+    "answer": "1"
+  },
+  {
+    "question_id": 393226002,
+    "image_id": "COCO_val2014_000000393226.jpg",
+    "question": "What does the truck on the left sell?",
+    "answer": "ice cream"
+  },
+  {
+    "question_id": 240301000,
+    "image_id": "COCO_val2014_000000240301.jpg",
+    "question": "Why is there a gap between the roof and wall?",
+    "answer": "yes"
+  },
+  {
+    "question_id": 240301001,
+    "image_id": "COCO_val2014_000000240301.jpg",
+    "question": "Is it daylight in this picture?",
+    "answer": "yes"
+  },
+  {
+    "question_id": 240301002,
+    "image_id": "COCO_val2014_000000240301.jpg",
+    "question": "Why is the cow laying down?",
+    "answer": "tired"
+  },
+  {
+    "question_id": 131089000,
+    "image_id": "COCO_val2014_000000131089.jpg",
+    "question": "What color is the grass in this picture?",
+    "answer": "green"
+  },
+  {
+    "question_id": 131089001,
+    "image_id": "COCO_val2014_000000131089.jpg",
+    "question": "Did the batter hit the ball?",
+    "answer": "yes"
+  },
+  {
+    "question_id": 131089002,
+    "image_id": "COCO_val2014_000000131089.jpg",
+    "question": "How many are playing ball?",
+    "answer": "1"
+  },
+  {
+    "question_id": 131089003,
+    "image_id": "COCO_val2014_000000131089.jpg",
+    "question": "Is there a chain link fence in the image?",
+    "answer": "no"
+  },
+  {
+    "question_id": 131089004,
+    "image_id": "COCO_val2014_000000131089.jpg",
+    "question": "Is the boy playing baseball?",
+    "answer": "yes"
+  },
+  {
+    "question_id": 262162000,
+    "image_id": "COCO_val2014_000000262162.jpg",
+    "question": "Is that a folding chair?",
+    "answer": "no"
+  },
+  {
+    "question_id": 262162001,
+    "image_id": "COCO_val2014_000000262162.jpg",
+    "question": "How many beds?",
+    "answer": "1"
+  },
+  {
+    "question_id": 262162002,
+    "image_id": "COCO_val2014_000000262162.jpg",
+    "question": "What color is the bedspread?",
+    "answer": "white"
+  },
+  {
+    "question_id": 262162003,
+    "image_id": "COCO_val2014_000000262162.jpg",
+    "question": "How many pictures are there?",
+    "answer": "7"
+  },
+  {
+    "question_id": 262162004,
+    "image_id": "COCO_val2014_000000262162.jpg",
+    "question": "Are these twin mattresses?",
+    "answer": "no"
+  },
+  {
+    "question_id": 262162005,
+    "image_id": "COCO_val2014_000000262162.jpg",
+    "question": "How many sources of light are there?",
+    "answer": "1"
+  },
+  {
+    "question_id": 262162006,
+    "image_id": "COCO_val2014_000000262162.jpg",
+    "question": "Is this room decorated for the 1970s?",
+    "answer": "no"
+  },
+  {
+    "question_id": 262162007,
+    "image_id": "COCO_val2014_000000262162.jpg",
+    "question": "Are the lights on in this room?",
+    "answer": "no"
+  },
+  {
+    "question_id": 262162008,
+    "image_id": "COCO_val2014_000000262162.jpg",
+    "question": "Are the windows big?",
+    "answer": "yes"
+  },
+  {
+    "question_id": 262162009,
+    "image_id": "COCO_val2014_000000262162.jpg",
+    "question": "What is the chair made of?",
+    "answer": "leather"
+  },
+  {
+    "question_id": 262162010,
+    "image_id": "COCO_val2014_000000262162.jpg",
+    "question": "Is this room in someone's home?",
+    "answer": "yes"
+  },
+  {
+    "question_id": 262162011,
+    "image_id": "COCO_val2014_000000262162.jpg",
+    "question": "Which room is this?",
+    "answer": "bedroom"
+  },
+  {
+    "question_id": 262162012,
+    "image_id": "COCO_val2014_000000262162.jpg",
+    "question": "Is the bed white?",
+    "answer": "yes"
+  },
+  {
+    "question_id": 262162013,
+    "image_id": "COCO_val2014_000000262162.jpg",
+    "question": "Could this be a hotel room?",
+    "answer": "no"
+  },
+  {
+    "question_id": 262162014,
+    "image_id": "COCO_val2014_000000262162.jpg",
+    "question": "Is the bed made?",
+    "answer": "yes"
+  },
+  {
+    "question_id": 262162015,
+    "image_id": "COCO_val2014_000000262162.jpg",
+    "question": "Are there bed headboards present in the photo?",
+    "answer": "no"
+  },
+  {
+    "question_id": 262162016,
+    "image_id": "COCO_val2014_000000262162.jpg",
+    "question": "Is there a mirror in the room?",
+    "answer": "no"
+  },
+  {
+    "question_id": 262162017,
+    "image_id": "COCO_val2014_000000262162.jpg",
+    "question": "What kind of room is this?",
+    "answer": "bedroom"
+  },
+  {
+    "question_id": 262162018,
+    "image_id": "COCO_val2014_000000262162.jpg",
+    "question": "How many chairs are in the photo?",
+    "answer": "1"
+  },
+  {
+    "question_id": 262162019,
+    "image_id": "COCO_val2014_000000262162.jpg",
+    "question": "Is the desk cluttered?",
+    "answer": "no"
+  },
+  {
+    "question_id": 262162020,
+    "image_id": "COCO_val2014_000000262162.jpg",
+    "question": "Has the bed been made?",
+    "answer": "yes"
+  },
+  {
+    "question_id": 262162021,
+    "image_id": "COCO_val2014_000000262162.jpg",
+    "question": "How many seats are there?",
+    "answer": "1"
+  },
+  {
+    "question_id": 262162022,
+    "image_id": "COCO_val2014_000000262162.jpg",
+    "question": "How many frames are on the wall?",
+    "answer": "7"
+  },
+  {
+    "question_id": 262162023,
+    "image_id": "COCO_val2014_000000262162.jpg",
+    "question": "What color are the walls?",
+    "answer": "white"
+  },
+  {
+    "question_id": 262162024,
+    "image_id": "COCO_val2014_000000262162.jpg",
+    "question": "Are there any boxes in the room?",
+    "answer": "no"
+  },
+  {
+    "question_id": 262162025,
+    "image_id": "COCO_val2014_000000262162.jpg",
+    "question": "Could this be a multi-purpose room?",
+    "answer": "yes"
+  },
+  {
+    "question_id": 262162026,
+    "image_id": "COCO_val2014_000000262162.jpg",
+    "question": "What animal print does that chair resemble?",
+    "answer": "none"
+  },
+  {
+    "question_id": 262162027,
+    "image_id": "COCO_val2014_000000262162.jpg",
+    "question": "What is behind the foot of the bed?",
+    "answer": "chair"
+  },
+  {
+    "question_id": 262162028,
+    "image_id": "COCO_val2014_000000262162.jpg",
+    "question": "What is the size of the bed?",
+    "answer": "queen"
+  },
+  {
+    "question_id": 262162029,
+    "image_id": "COCO_val2014_000000262162.jpg",
+    "question": "How many pictures on the wall?",
+    "answer": "7"
+  },
+  {
+    "question_id": 393243000,
+    "image_id": "COCO_val2014_000000393243.jpg",
+    "question": "Will this kid leave the powdered sugar on his face?",
+    "answer": "yes"
+  },
+  {
+    "question_id": 393243001,
+    "image_id": "COCO_val2014_000000393243.jpg",
+    "question": "What is the child eating?",
+    "answer": "donut"
+  },
+  {
+    "question_id": 393243002,
+    "image_id": "COCO_val2014_000000393243.jpg",
+    "question": "Is this person wearing a tie?",
+    "answer": "no"
+  },
+  {
+    "question_id": 393243003,
+    "image_id": "COCO_val2014_000000393243.jpg",
+    "question": "What color is the kids hair?",
+    "answer": "blonde"
+  },
+  {
+    "question_id": 262175000,
+    "image_id": "COCO_val2014_000000262175.jpg",
+    "question": "Is the man's tie purple?",
+    "answer": "no"
+  },
+  {
+    "question_id": 262175001,
+    "image_id": "COCO_val2014_000000262175.jpg",
+    "question": "Where was the picture taken of the man?",
+    "answer": "forest"
+  },
+  {
+    "question_id": 262175002,
+    "image_id": "COCO_val2014_000000262175.jpg",
+    "question": "What is the man wearing on his head?",
+    "answer": "hat"
+  },
+  {
+    "question_id": 262175003,
+    "image_id": "COCO_val2014_000000262175.jpg",
+    "question": "Is this a designer tie?",
+    "answer": "no"
+  },
+  {
+    "question_id": 131108000,
+    "image_id": "COCO_val2014_000000131108.jpg",
+    "question": "Is this photo color?",
+    "answer": "no"
+  },
+  {
+    "question_id": 131108001,
+    "image_id": "COCO_val2014_000000131108.jpg",
+    "question": "Does the door open inward or outward?",
+    "answer": "inward"
+  },
+  {
+    "question_id": 131108002,
+    "image_id": "COCO_val2014_000000131108.jpg",
+    "question": "Is there a drainage in the pic?",
+    "answer": "yes"
+  },
+  {
+    "question_id": 393254000,
+    "image_id": "COCO_val2014_000000393254.jpg",
+    "question": "What does the sentence on the top say?",
+    "answer": "this is camping"
+  },
+  {
+    "question_id": 393254001,
+    "image_id": "COCO_val2014_000000393254.jpg",
+    "question": "What kind of vehicle is the RV pulling on the bottom picture?",
+    "answer": "jeep"
+  },
+  {
+    "question_id": 393254002,
+    "image_id": "COCO_val2014_000000393254.jpg",
+    "question": "Where is the camping tent?",
+    "answer": "woods"
+  },
+  {
+    "question_id": 42000,
+    "image_id": "COCO_val2014_000000000042.jpg",
+    "question": "What color are the gym shoes?",
+    "answer": "white"
+  },
+  {
+    "question_id": 42001,
+    "image_id": "COCO_val2014_000000000042.jpg",
+    "question": "Is there a red sandal here?",
+    "answer": "yes"
+  },
+  {
+    "question_id": 42002,
+    "image_id": "COCO_val2014_000000000042.jpg",
+    "question": "What color is the flip flop?",
+    "answer": "red"
+  },
+  {
+    "question_id": 131115000,
+    "image_id": "COCO_val2014_000000131115.jpg",
+    "question": "Are there players in the dugout?",
+    "answer": "yes"
+  },
+  {
+    "question_id": 131115001,
+    "image_id": "COCO_val2014_000000131115.jpg",
+    "question": "Is the battery looking at the ball?",
+    "answer": "no"
+  },
+  {
+    "question_id": 131115002,
+    "image_id": "COCO_val2014_000000131115.jpg",
+    "question": "How many people are on the field?",
+    "answer": "3"
+  },
+  {
+    "question_id": 262189000,
+    "image_id": "COCO_val2014_000000262189.jpg",
+    "question": "How many signs?",
+    "answer": "4"
+  },
+  {
+    "question_id": 262189001,
+    "image_id": "COCO_val2014_000000262189.jpg",
+    "question": "What color is the Salisbury Rd. sign?",
+    "answer": "white"
+  },
+  {
+    "question_id": 262189002,
+    "image_id": "COCO_val2014_000000262189.jpg",
+    "question": "What does the last sign say?",
+    "answer": "ross st"
+  },
+  {
+    "question_id": 393266000,
+    "image_id": "COCO_val2014_000000393266.jpg",
+    "question": "What color is the sign?",
+    "answer": "red and yellow"
+  },
+  {
+    "question_id": 393266001,
+    "image_id": "COCO_val2014_000000393266.jpg",
+    "question": "Can you turn right or left in the tunnel?",
+    "answer": "no"
+  },
+  {
+    "question_id": 393266002,
+    "image_id": "COCO_val2014_000000393266.jpg",
+    "question": "What color is the plant?",
+    "answer": "green"
+  },
+  {
+    "question_id": 393267000,
+    "image_id": "COCO_val2014_000000393267.jpg",
+    "question": "What color is the woman's shirt on the left?",
+    "answer": "black"
+  },
+  {
+    "question_id": 393267001,
+    "image_id": "COCO_val2014_000000393267.jpg",
+    "question": "What type of beverage is being displayed?",
+    "answer": "wine"
+  },
+  {
+    "question_id": 393267002,
+    "image_id": "COCO_val2014_000000393267.jpg",
+    "question": "Why are some people wearing hats?",
+    "answer": "nobody is wearing hats"
+  },
+  {
+    "question_id": 393267003,
+    "image_id": "COCO_val2014_000000393267.jpg",
+    "question": "What kind of event are the people involved in?",
+    "answer": "wine tasting"
+  },
+  {
+    "question_id": 262197000,
+    "image_id": "COCO_val2014_000000262197.jpg",
+    "question": "How many skyscrapers are there?",
+    "answer": "2"
+  },
+  {
+    "question_id": 262197001,
+    "image_id": "COCO_val2014_000000262197.jpg",
+    "question": "What is the color of the building in the background?",
+    "answer": "brown"
+  },
+  {
+    "question_id": 262197002,
+    "image_id": "COCO_val2014_000000262197.jpg",
+    "question": "Is there a tree in front of the building?",
+    "answer": "yes"
+  },
+  {
+    "question_id": 262197003,
+    "image_id": "COCO_val2014_000000262197.jpg",
+    "question": "Is there a person riding a bike?",
+    "answer": "no"
+  },
+  {
+    "question_id": 262197004,
+    "image_id": "COCO_val2014_000000262197.jpg",
+    "question": "Are there lights on in the two buildings?",
+    "answer": "yes"
+  },
+  {
+    "question_id": 262197005,
+    "image_id": "COCO_val2014_000000262197.jpg",
+    "question": "How many stories is the building on the left?",
+    "answer": "3"
+  },
+  {
+    "question_id": 262197006,
+    "image_id": "COCO_val2014_000000262197.jpg",
+    "question": "Is this a hospital?",
+    "answer": "yes"
+  },
+  {
+    "question_id": 262197007,
+    "image_id": "COCO_val2014_000000262197.jpg",
+    "question": "How many umbrellas do you see?",
+    "answer": "0"
+  },
+  {
+    "question_id": 262197008,
+    "image_id": "COCO_val2014_000000262197.jpg",
+    "question": "How many colors is the building on the right painted?",
+    "answer": "1"
+  },
+  {
+    "question_id": 262197009,
+    "image_id": "COCO_val2014_000000262197.jpg",
+    "question": "What is on the boy's back walking?",
+    "answer": "backpack"
+  },
+  {
+    "question_id": 262197010,
+    "image_id": "COCO_val2014_000000262197.jpg",
+    "question": "How many modes of transportation are depicted?",
+    "answer": "0"
+  },
+  {
+    "question_id": 262197011,
+    "image_id": "COCO_val2014_000000262197.jpg",
+    "question": "What color is the building?",
+    "answer": "brown"
+  },
+  {
+    "question_id": 393271000,
+    "image_id": "COCO_val2014_000000393271.jpg",
+    "question": "Is it still snowing in the picture?",
+    "answer": "yes"
+  },
+  {
+    "question_id": 393271001,
+    "image_id": "COCO_val2014_000000393271.jpg",
+    "question": "Does this appear to be a photo of multiple exposures of the black clad snowboarder?",
+    "answer": "yes"
+  },
+  {
+    "question_id": 393271002,
+    "image_id": "COCO_val2014_000000393271.jpg",
+    "question": "How many people can you see in the picture?",
+    "answer": "8"
+  },
+  {
+    "question_id": 262200000,
+    "image_id": "COCO_val2014_000000262200.jpg",
+    "question": "Is this an adult party?",
+    "answer": "no"
+  },
+  {
+    "question_id": 262200001,
+    "image_id": "COCO_val2014_000000262200.jpg",
+    "question": "What is being celebrated?",
+    "answer": "birthday"
+  },
+  {
+    "question_id": 262200002,
+    "image_id": "COCO_val2014_000000262200.jpg",
+    "question": "Who is in front of the cake with candles?",
+    "answer": "boy"
+  },
+  {
+    "question_id": 393274000,
+    "image_id": "COCO_val2014_000000393274.jpg",
+    "question": "What is this vehicle?",
+    "answer": "train"
+  },
+  {
+    "question_id": 393274001,
+    "image_id": "COCO_val2014_000000393274.jpg",
+    "question": "Can you see the hook up for the train?",
+    "answer": "no"
+  },
+  {
+    "question_id": 393274002,
+    "image_id": "COCO_val2014_000000393274.jpg",
+    "question": "Is this train at the station?",
+    "answer": "yes"
+  },
+  {
+    "question_id": 393274003,
+    "image_id": "COCO_val2014_000000393274.jpg",
+    "question": "What is cast?",
+    "answer": "shadow"
+  },
+  {
+    "question_id": 393274004,
+    "image_id": "COCO_val2014_000000393274.jpg",
+    "question": "What is the background metal structure?",
+    "answer": "platform"
+  },
+  {
+    "question_id": 393274005,
+    "image_id": "COCO_val2014_000000393274.jpg",
+    "question": "Is there smoke coming out of the train?",
+    "answer": "no"
+  },
+  {
+    "question_id": 393274006,
+    "image_id": "COCO_val2014_000000393274.jpg",
+    "question": "Is this station in a rural setting?",
+    "answer": "yes"
+  },
+  {
+    "question_id": 393274007,
+    "image_id": "COCO_val2014_000000393274.jpg",
+    "question": "Are the train tracks clear?",
+    "answer": "yes"
+  },
+  {
+    "question_id": 131131000,
+    "image_id": "COCO_val2014_000000131131.jpg",
+    "question": "What type of cat is this?",
+    "answer": "tabby"
+  },
+  {
+    "question_id": 131131001,
+    "image_id": "COCO_val2014_000000131131.jpg",
+    "question": "What is written lg in the pic?",
+    "answer": "monitor"
+  },
+  {
+    "question_id": 131131002,
+    "image_id": "COCO_val2014_000000131131.jpg",
+    "question": "How many cats are in the image?",
+    "answer": "2"
+  },
+  {
+    "question_id": 393277000,
+    "image_id": "COCO_val2014_000000393277.jpg",
+    "question": "Are there any tour buses?",
+    "answer": "no"
+  },
+  {
+    "question_id": 393277001,
+    "image_id": "COCO_val2014_000000393277.jpg",
+    "question": "What's the statue of?",
+    "answer": "clock tower"
+  },
+  {
+    "question_id": 393277002,
+    "image_id": "COCO_val2014_000000393277.jpg",
+    "question": "Are all three cars facing the same direction?",
+    "answer": "no"
+  },
+  {
+    "question_id": 393277003,
+    "image_id": "COCO_val2014_000000393277.jpg",
+    "question": "What year is the car?",
+    "answer": "2010"
+  },
+  {
+    "question_id": 393277004,
+    "image_id": "COCO_val2014_000000393277.jpg",
+    "question": "What color is the sky?",
+    "answer": "blue"
+  },
+  {
+    "question_id": 393277005,
+    "image_id": "COCO_val2014_000000393277.jpg",
+    "question": "What time is it on the clock?",
+    "answer": "8:35"
+  },
+  {
+    "question_id": 393277006,
+    "image_id": "COCO_val2014_000000393277.jpg",
+    "question": "Are there a lot of people milling around?",
+    "answer": "no"
+  },
+  {
+    "question_id": 393277007,
+    "image_id": "COCO_val2014_000000393277.jpg",
+    "question": "Is the building large?",
+    "answer": "yes"
+  },
+  {
+    "question_id": 393277008,
+    "image_id": "COCO_val2014_000000393277.jpg",
+    "question": "How is the weather?",
+    "answer": "cloudy"
+  },
+  {
+    "question_id": 393277009,
+    "image_id": "COCO_val2014_000000393277.jpg",
+    "question": "What color is the building the background?",
+    "answer": "gray"
+  },
+  {
+    "question_id": 393277010,
+    "image_id": "COCO_val2014_000000393277.jpg",
+    "question": "What time is it?",
+    "answer": "8:35"
+  },
+  {
+    "question_id": 393277011,
+    "image_id": "COCO_val2014_000000393277.jpg",
+    "question": "Does it rain here a lot?",
+    "answer": "yes"
+  },
+  {
+    "question_id": 393277012,
+    "image_id": "COCO_val2014_000000393277.jpg",
+    "question": "Which famous landmark appears in the background?",
+    "answer": "big ben"
+  },
+  {
+    "question_id": 393277013,
+    "image_id": "COCO_val2014_000000393277.jpg",
+    "question": "Is that a cake?",
+    "answer": "no"
+  },
+  {
+    "question_id": 393277014,
+    "image_id": "COCO_val2014_000000393277.jpg",
+    "question": "Is this a one way street?",
+    "answer": "no"
+  },
+  {
+    "question_id": 393277015,
+    "image_id": "COCO_val2014_000000393277.jpg",
+    "question": "What color is the dome of the building off in the distance?",
+    "answer": "red"
+  },
+  {
+    "question_id": 393277016,
+    "image_id": "COCO_val2014_000000393277.jpg",
+    "question": "What is in the tower?",
+    "answer": "clock"
+  },
+  {
+    "question_id": 393282000,
+    "image_id": "COCO_val2014_000000393282.jpg",
+    "question": "Is the giraffe a baby?",
+    "answer": "yes"
+  },
+  {
+    "question_id": 393282001,
+    "image_id": "COCO_val2014_000000393282.jpg",
+    "question": "How many giraffes are there?",
+    "answer": "2"
+  },
+  {
+    "question_id": 393282002,
+    "image_id": "COCO_val2014_000000393282.jpg",
+    "question": "Are the animals in the shade?",
+    "answer": "no"
+  },
+  {
+    "question_id": 393282003,
+    "image_id": "COCO_val2014_000000393282.jpg",
+    "question": "How many giraffes can been seen?",
+    "answer": "2"
+  },
+  {
+    "question_id": 393282004,
+    "image_id": "COCO_val2014_000000393282.jpg",
+    "question": "Are the animals in the wild?",
+    "answer": "yes"
+  },
+  {
+    "question_id": 393282005,
+    "image_id": "COCO_val2014_000000393282.jpg",
+    "question": "Why is there a white roofed open pavilion?",
+    "answer": "for shade"
+  },
+  {
+    "question_id": 393282006,
+    "image_id": "COCO_val2014_000000393282.jpg",
+    "question": "Will these giraffes be eating the grass for dinner?",
+    "answer": "no"
+  },
+  {
+    "question_id": 393282007,
+    "image_id": "COCO_val2014_000000393282.jpg",
+    "question": "Do you see a body of water in the picture?",
+    "answer": "no"
+  },
+  {
+    "question_id": 393282008,
+    "image_id": "COCO_val2014_000000393282.jpg",
+    "question": "What is in front of the giraffe?",
+    "answer": "dirt"
+  },
+  {
+    "question_id": 393282009,
+    "image_id": "COCO_val2014_000000393282.jpg",
+    "question": "How many giraffe are pictured?",
+    "answer": "2"
+  },
+  {
+    "question_id": 393282010,
+    "image_id": "COCO_val2014_000000393282.jpg",
+    "question": "Where do these animals live?",
+    "answer": "zoo"
+  },
+  {
+    "question_id": 393282011,
+    "image_id": "COCO_val2014_000000393282.jpg",
+    "question": "What are these animals?",
+    "answer": "giraffes"
+  },
+  {
+    "question_id": 393284000,
+    "image_id": "COCO_val2014_000000393284.jpg",
+    "question": "Is this a beach scene?",
+    "answer": "no"
+  },
+  {
+    "question_id": 393284001,
+    "image_id": "COCO_val2014_000000393284.jpg",
+    "question": "What kind of object is the kid riding?",
+    "answer": "snowboard"
+  },
+  {
+    "question_id": 393284002,
+    "image_id": "COCO_val2014_000000393284.jpg",
+    "question": "What is the this person doing?",
+    "answer": "snowboarding"
+  },
+  {
+    "question_id": 393284003,
+    "image_id": "COCO_val2014_000000393284.jpg",
+    "question": "What sport is the man doing?",
+    "answer": "snowboarding"
+  },
+  {
+    "question_id": 393284004,
+    "image_id": "COCO_val2014_000000393284.jpg",
+    "question": "Is this man snowboarding?",
+    "answer": "yes"
+  },
+  {
+    "question_id": 393284005,
+    "image_id": "COCO_val2014_000000393284.jpg",
+    "question": "Is there any snow on the trees?",
+    "answer": "no"
+  },
+  {
+    "question_id": 393284006,
+    "image_id": "COCO_val2014_000000393284.jpg",
+    "question": "Is this person flying?",
+    "answer": "no"
+  },
+  {
+    "question_id": 393284007,
+    "image_id": "COCO_val2014_000000393284.jpg",
+    "question": "Is this man flying off of the ski slope?",
+    "answer": "yes"
+  },
+  {
+    "question_id": 393284008,
+    "image_id": "COCO_val2014_000000393284.jpg",
+    "question": "What is the person wearing?",
+    "answer": "ski gear"
+  },
+  {
+    "question_id": 393284009,
+    "image_id": "COCO_val2014_000000393284.jpg",
+    "question": "What is the man doing?",
+    "answer": "snowboarding"
+  },
+  {
+    "question_id": 393284010,
+    "image_id": "COCO_val2014_000000393284.jpg",
+    "question": "What pattern is painted on the helmet?",
+    "answer": "no helmet"
+  },
+  {
+    "question_id": 393284011,
+    "image_id": "COCO_val2014_000000393284.jpg",
+    "question": "Is he going to land?",
+    "answer": "yes"
+  },
+  {
+    "question_id": 393284012,
+    "image_id": "COCO_val2014_000000393284.jpg",
+    "question": "What sport is the man participating in?",
+    "answer": "snowboarding"
+  },
+  {
+    "question_id": 393284013,
+    "image_id": "COCO_val2014_000000393284.jpg",
+    "question": "What is in the air?",
+    "answer": "snowboarder"
+  },
+  {
+    "question_id": 393284014,
+    "image_id": "COCO_val2014_000000393284.jpg",
+    "question": "Does the man have goggles on?",
+    "answer": "yes"
+  },
+  {
+    "question_id": 393284015,
+    "image_id": "COCO_val2014_000000393284.jpg",
+    "question": "What color is the man's jacket?",
+    "answer": "red"
+  },
+  {
+    "question_id": 393288000,
+    "image_id": "COCO_val2014_000000393288.jpg",
+    "question": "What kind of building is this?",
+    "answer": "church"
+  },
+  {
+    "question_id": 393288001,
+    "image_id": "COCO_val2014_000000393288.jpg",
+    "question": "What color is the dome shaped roof in the back?",
+    "answer": "gray"
+  },
+  {
+    "question_id": 393288002,
+    "image_id": "COCO_val2014_000000393288.jpg",
+    "question": "What color is the church?",
+    "answer": "brown"
+  },
+  {
+    "question_id": 393288003,
+    "image_id": "COCO_val2014_000000393288.jpg",
+    "question": "Where are the cars?",
+    "answer": "street"
+  },
+  {
+    "question_id": 393288004,
+    "image_id": "COCO_val2014_000000393288.jpg",
+    "question": "What is displayed under the triangular dome?",
+    "answer": "windows"
+  },
+  {
+    "question_id": 524361000,
+    "image_id": "COCO_val2014_000000524361.jpg",
+    "question": "Where is the bird?",
+    "answer": "on metal"
+  },
+  {
+    "question_id": 524361001,
+    "image_id": "COCO_val2014_000000524361.jpg",
+    "question": "How many birds?",
+    "answer": "1"
+  },
+  {
+    "question_id": 524361002,
+    "image_id": "COCO_val2014_000000524361.jpg",
+    "question": "What color are the bird's feathers?",
+    "answer": "gray"
+  },
+  {
+    "question_id": 74000,
+    "image_id": "COCO_val2014_000000000074.jpg",
+    "question": "Does this dog have a collar?",
+    "answer": "no"
+  },
+  {
+    "question_id": 74001,
+    "image_id": "COCO_val2014_000000000074.jpg",
+    "question": "Where is the dog laying?",
+    "answer": "sidewalk"
+  },
+  {
+    "question_id": 74002,
+    "image_id": "COCO_val2014_000000000074.jpg",
+    "question": "What is the dog doing?",
+    "answer": "sleeping"
+  },
+  {
+    "question_id": 131152000,
+    "image_id": "COCO_val2014_000000131152.jpg",
+    "question": "Are any of these people wearing a wetsuit?",
+    "answer": "yes"
+  },
+  {
+    "question_id": 131152001,
+    "image_id": "COCO_val2014_000000131152.jpg",
+    "question": "How are the waves?",
+    "answer": "small"
+  },
+  {
+    "question_id": 131152002,
+    "image_id": "COCO_val2014_000000131152.jpg",
+    "question": "How many people are here?",
+    "answer": "5"
+  },
+  {
+    "question_id": 131152003,
+    "image_id": "COCO_val2014_000000131152.jpg",
+    "question": "Are these people wet?",
+    "answer": "yes"
+  },
+  {
+    "question_id": 262227000,
+    "image_id": "COCO_val2014_000000262227.jpg",
+    "question": "Are there pill bottles?",
+    "answer": "no"
+  },
+  {
+    "question_id": 262227001,
+    "image_id": "COCO_val2014_000000262227.jpg",
+    "question": "What kind of sign is above the doorway?",
+    "answer": "exit"
+  },
+  {
+    "question_id": 262227002,
+    "image_id": "COCO_val2014_000000262227.jpg",
+    "question": "Is the computer a popular model?",
+    "answer": "yes"
+  },
+  {
+    "question_id": 262227003,
+    "image_id": "COCO_val2014_000000262227.jpg",
+    "question": "What color is the ribbon?",
+    "answer": "purple"
+  },
+  {
+    "question_id": 262228000,
+    "image_id": "COCO_val2014_000000262228.jpg",
+    "question": "What is the ground made of?",
+    "answer": "bricks"
+  },
+  {
+    "question_id": 262228001,
+    "image_id": "COCO_val2014_000000262228.jpg",
+    "question": "Why are the bicycles chained?",
+    "answer": "bike rack"
+  },
+  {
+    "question_id": 262228002,
+    "image_id": "COCO_val2014_000000262228.jpg",
+    "question": "What type of vehicles are these?",
+    "answer": "bikes"
+  },
+  {
+    "question_id": 262228003,
+    "image_id": "COCO_val2014_000000262228.jpg",
+    "question": "Are these comfortable chairs?",
+    "answer": "no"
+  },
+  {
+    "question_id": 262228004,
+    "image_id": "COCO_val2014_000000262228.jpg",
+    "question": "Where are these bicycles chained at?",
+    "answer": "bike rack"
+  },
+  {
+    "question_id": 262228005,
+    "image_id": "COCO_val2014_000000262228.jpg",
+    "question": "What is on the ground?",
+    "answer": "bricks"
+  },
+  {
+    "question_id": 262229000,
+    "image_id": "COCO_val2014_000000262229.jpg",
+    "question": "What is gliding in the air?",
+    "answer": "nothing"
+  },
+  {
+    "question_id": 262229001,
+    "image_id": "COCO_val2014_000000262229.jpg",
+    "question": "What sport are the girls playing?",
+    "answer": "soccer"
+  },
+  {
+    "question_id": 262229002,
+    "image_id": "COCO_val2014_000000262229.jpg",
+    "question": "Are the girls professionals?",
+    "answer": "no"
+  },
+  {
+    "question_id": 262229003,
+    "image_id": "COCO_val2014_000000262229.jpg",
+    "question": "How many babies are there?",
+    "answer": "0"
+  },
+  {
+    "question_id": 262229004,
+    "image_id": "COCO_val2014_000000262229.jpg",
+    "question": "Are these men or women?",
+    "answer": "women"
+  },
+  {
+    "question_id": 262229005,
+    "image_id": "COCO_val2014_000000262229.jpg",
+    "question": "What are on the girls heads?",
+    "answer": "headbands"
+  },
+  {
+    "question_id": 262229006,
+    "image_id": "COCO_val2014_000000262229.jpg",
+    "question": "What game are they playing?",
+    "answer": "soccer"
+  },
+  {
+    "question_id": 131159000,
+    "image_id": "COCO_val2014_000000131159.jpg",
+    "question": "Where is the bear sitting?",
+    "answer": "car floor"
+  },
+  {
+    "question_id": 131159001,
+    "image_id": "COCO_val2014_000000131159.jpg",
+    "question": "Is the bear real?",
+    "answer": "no"
+  },
+  {
+    "question_id": 131159002,
+    "image_id": "COCO_val2014_000000131159.jpg",
+    "question": "What is the color of the bear?",
+    "answer": "yellow"
+  },
+  {
+    "question_id": 262235000,
+    "image_id": "COCO_val2014_000000262235.jpg",
+    "question": "What type of facial expression does the woman have?",
+    "answer": "smile"
+  },
+  {
+    "question_id": 262235001,
+    "image_id": "COCO_val2014_000000262235.jpg",
+    "question": "What covers the window?",
+    "answer": "curtain"
+  },
+  {
+    "question_id": 262235002,
+    "image_id": "COCO_val2014_000000262235.jpg",
+    "question": "What color are the woman's nails?",
+    "answer": "clear"
+  },
+  {
+    "question_id": 262235003,
+    "image_id": "COCO_val2014_000000262235.jpg",
+    "question": "What does the woman have around her neck?",
+    "answer": "lanyard"
+  },
+  {
+    "question_id": 262235004,
+    "image_id": "COCO_val2014_000000262235.jpg",
+    "question": "Who is smiling?",
+    "answer": "woman"
+  },
+  {
+    "question_id": 262235005,
+    "image_id": "COCO_val2014_000000262235.jpg",
+    "question": "Is this a woman or man?",
+    "answer": "woman"
+  },
+  {
+    "question_id": 262235006,
+    "image_id": "COCO_val2014_000000262235.jpg",
+    "question": "What is the girl doing?",
+    "answer": "talking on phone"
+  },
+  {
+    "question_id": 524382000,
+    "image_id": "COCO_val2014_000000524382.jpg",
+    "question": "What brand of dogs are these?",
+    "answer": "beagles"
+  },
+  {
+    "question_id": 524382001,
+    "image_id": "COCO_val2014_000000524382.jpg",
+    "question": "What is keeping the dogs from running away?",
+    "answer": "fence"
+  },
+  {
+    "question_id": 524382002,
+    "image_id": "COCO_val2014_000000524382.jpg",
+    "question": "Are all the dogs looking in the same direction?",
+    "answer": "yes"
+  },
+  {
+    "question_id": 262242000,
+    "image_id": "COCO_val2014_000000262242.jpg",
+    "question": "What is the women's racket touching?",
+    "answer": "ball"
+  },
+  {
+    "question_id": 262242001,
+    "image_id": "COCO_val2014_000000262242.jpg",
+    "question": "What is stretched across the court?",
+    "answer": "net"
+  },
+  {
+    "question_id": 262242002,
+    "image_id": "COCO_val2014_000000262242.jpg",
+    "question": "Does the man enjoy tennis?",
+    "answer": "yes"
+  },
+  {
+    "question_id": 262242003,
+    "image_id": "COCO_val2014_000000262242.jpg",
+    "question": "What color is the court?",
+    "answer": "green"
+  },
+  {
+    "question_id": 262242004,
+    "image_id": "COCO_val2014_000000262242.jpg",
+    "question": "Are the players tired?",
+    "answer": "yes"
+  },
+  {
+    "question_id": 262242005,
+    "image_id": "COCO_val2014_000000262242.jpg",
+    "question": "Is the court blue?",
+    "answer": "no"
+  },
+  {
+    "question_id": 262242006,
+    "image_id": "COCO_val2014_000000262242.jpg",
+    "question": "Is he playing doubles?",
+    "answer": "yes"
+  },
+  {
+    "question_id": 262242007,
+    "image_id": "COCO_val2014_000000262242.jpg",
+    "question": "Are both men wearing hats?",
+    "answer": "no"
+  },
+  {
+    "question_id": 262242008,
+    "image_id": "COCO_val2014_000000262242.jpg",
+    "question": "Are these two men professional tennis players?",
+    "answer": "no"
+  },
+  {
+    "question_id": 131171000,
+    "image_id": "COCO_val2014_000000131171.jpg",
+    "question": "Is this bread?",
+    "answer": "yes"
+  },
+  {
+    "question_id": 131171001,
+    "image_id": "COCO_val2014_000000131171.jpg",
+    "question": "How many bins?",
+    "answer": "2"
+  },
+  {
+    "question_id": 131171002,
+    "image_id": "COCO_val2014_000000131171.jpg",
+    "question": "Does this look like a healthy meal?",
+    "answer": "yes"
+  },
+  {
+    "question_id": 262161000,
+    "image_id": "COCO_val2014_000000262161.jpg",
+    "question": "How many exhaust pipes are shown in this photo?",
+    "answer": "1"
+  },
+  {
+    "question_id": 262161001,
+    "image_id": "COCO_val2014_000000262161.jpg",
+    "question": "Is the silver bike new?",
+    "answer": "no"
+  },
+  {
+    "question_id": 262161002,
+    "image_id": "COCO_val2014_000000262161.jpg",
+    "question": "Is the grass bright green?",
+    "answer": "yes"
+  },
+  {
+    "question_id": 262161003,
+    "image_id": "COCO_val2014_000000262161.jpg",
+    "question": "What is the bike on?",
+    "answer": "grass"
+  },
+  {
+    "question_id": 262161004,
+    "image_id": "COCO_val2014_000000262161.jpg",
+    "question": "Why is there a number on this vehicle?",
+    "answer": "750"
+  },
+  {
+    "question_id": 262161005,
+    "image_id": "COCO_val2014_000000262161.jpg",
+    "question": "Why is there a number on the vehicle?",
+    "answer": "750"
+  },
+  {
+    "question_id": 262161006,
+    "image_id": "COCO_val2014_000000262161.jpg",
+    "question": "Who is the maker of the scooter?",
+    "answer": "ducati"
+  },
+  {
+    "question_id": 262161007,
+    "image_id": "COCO_val2014_000000262161.jpg",
+    "question": "What color is the bike on the right?",
+    "answer": "gray"
+  },
+  {
+    "question_id": 262161008,
+    "image_id": "COCO_val2014_000000262161.jpg",
+    "question": "Does the bike in the foreground have a single or a double seat?",
+    "answer": "single"
+  },
+  {
+    "question_id": 262161009,
+    "image_id": "COCO_val2014_000000262161.jpg",
+    "question": "Is the blue container on the ground blocking the motorcycle?",
+    "answer": "no"
+  },
+  {
+    "question_id": 262161010,
+    "image_id": "COCO_val2014_000000262161.jpg",
+    "question": "What is that white thing behind the motorcyclist?",
+    "answer": "car"
+  },
+  {
+    "question_id": 262161011,
+    "image_id": "COCO_val2014_000000262161.jpg",
+    "question": "What color is the bike?",
+    "answer": "silver"
+  },
+  {
+    "question_id": 262161012,
+    "image_id": "COCO_val2014_000000262161.jpg",
+    "question": "How many wheels do you see?",
+    "answer": "4"
+  },
+  {
+    "question_id": 262161013,
+    "image_id": "COCO_val2014_000000262161.jpg",
+    "question": "How is this red bike called?",
+    "answer": "motorcycle"
+  },
+  {
+    "question_id": 262161014,
+    "image_id": "COCO_val2014_000000262161.jpg",
+    "question": "Does this bike travel often?",
+    "answer": "yes"
+  },
+  {
+    "question_id": 262161015,
+    "image_id": "COCO_val2014_000000262161.jpg",
+    "question": "What color is the seat?",
+    "answer": "black"
+  },
+  {
+    "question_id": 262161016,
+    "image_id": "COCO_val2014_000000262161.jpg",
+    "question": "What kind of a show does this look like it is despite the motorcycle?",
+    "answer": "car"
+  },
+  {
+    "question_id": 262161017,
+    "image_id": "COCO_val2014_000000262161.jpg",
+    "question": "Is this motorcycle propped up?",
+    "answer": "yes"
+  },
+  {
+    "question_id": 262161018,
+    "image_id": "COCO_val2014_000000262161.jpg",
+    "question": "What number is on the motorcycle?",
+    "answer": "750"
+  },
+  {
+    "question_id": 262161019,
+    "image_id": "COCO_val2014_000000262161.jpg",
+    "question": "What make is the bike?",
+    "answer": "ducati"
+  },
+  {
+    "question_id": 262161020,
+    "image_id": "COCO_val2014_000000262161.jpg",
+    "question": "Are both motorbikes the same size?",
+    "answer": "no"
+  },
+  {
+    "question_id": 524392000,
+    "image_id": "COCO_val2014_000000524392.jpg",
+    "question": "What color is the fridge?",
+    "answer": "silver"
+  },
+  {
+    "question_id": 524392001,
+    "image_id": "COCO_val2014_000000524392.jpg",
+    "question": "Is the light on?",
+    "answer": "yes"
+  },
+  {
+    "question_id": 524392002,
+    "image_id": "COCO_val2014_000000524392.jpg",
+    "question": "What is this appliance used for?",
+    "answer": "refrigeration"
+  },
+  {
+    "question_id": 262262000,
+    "image_id": "COCO_val2014_000000262262.jpg",
+    "question": "Is the time correct?",
+    "answer": "yes"
+  },
+  {
+    "question_id": 262262001,
+    "image_id": "COCO_val2014_000000262262.jpg",
+    "question": "Is it an overcast day?",
+    "answer": "yes"
+  },
+  {
+    "question_id": 262262002,
+    "image_id": "COCO_val2014_000000262262.jpg",
+    "question": "What type of building is this?",
+    "answer": "clock tower"
+  },
+  {
+    "question_id": 393338000,
+    "image_id": "COCO_val2014_000000393338.jpg",
+    "question": "What  2 colors are the flowers?",
+    "answer": "red and yellow"
+  },
+  {
+    "question_id": 393338001,
+    "image_id": "COCO_val2014_000000393338.jpg",
+    "question": "What kind of flowers are in the vase?",
+    "answer": "tulips"
+  },
+  {
+    "question_id": 393338002,
+    "image_id": "COCO_val2014_000000393338.jpg",
+    "question": "What color is the vase?",
+    "answer": "clear"
+  },
+  {
+    "question_id": 262274000,
+    "image_id": "COCO_val2014_000000262274.jpg",
+    "question": "Who left their surfboard?",
+    "answer": "lifeguard"
+  },
+  {
+    "question_id": 262274001,
+    "image_id": "COCO_val2014_000000262274.jpg",
+    "question": "What is written on the surfboard?",
+    "answer": "lifeguard"
+  },
+  {
+    "question_id": 262274002,
+    "image_id": "COCO_val2014_000000262274.jpg",
+    "question": "What is written on the board?",
+    "answer": "lifeguard"
+  },
+  {
+    "question_id": 262274003,
+    "image_id": "COCO_val2014_000000262274.jpg",
+    "question": "How many boards are there?",
+    "answer": "1"
+  },
+  {
+    "question_id": 262274004,
+    "image_id": "COCO_val2014_000000262274.jpg",
+    "question": "Is it going to rain?",
+    "answer": "no"
+  },
+  {
+    "question_id": 262274005,
+    "image_id": "COCO_val2014_000000262274.jpg",
+    "question": "Is it low tide?",
+    "answer": "yes"
+  },
+  {
+    "question_id": 262274006,
+    "image_id": "COCO_val2014_000000262274.jpg",
+    "question": "Are there palm trees on the board?",
+    "answer": "no"
+  },
+  {
+    "question_id": 262274007,
+    "image_id": "COCO_val2014_000000262274.jpg",
+    "question": "Is it cloudy?",
+    "answer": "no"
+  },
+  {
+    "question_id": 262275000,
+    "image_id": "COCO_val2014_000000262275.jpg",
+    "question": "How old is the girl?",
+    "answer": "6"
+  },
+  {
+    "question_id": 262275001,
+    "image_id": "COCO_val2014_000000262275.jpg",
+    "question": "What color is the horse?",
+    "answer": "brown"
+  },
+  {
+    "question_id": 262275002,
+    "image_id": "COCO_val2014_000000262275.jpg",
+    "question": "Is the girl sitting on the horse correctly?",
+    "answer": "yes"
+  },
+  {
+    "question_id": 262275003,
+    "image_id": "COCO_val2014_000000262275.jpg",
+    "question": "Is this an English saddle?",
+    "answer": "yes"
+  },
+  {
+    "question_id": 262275004,
+    "image_id": "COCO_val2014_000000262275.jpg",
+    "question": "What is on the little girls head?",
+    "answer": "helmet"
+  },
+  {
+    "question_id": 133000,
+    "image_id": "COCO_val2014_000000000133.jpg",
+    "question": "What color is lamp?",
+    "answer": "blue"
+  },
+  {
+    "question_id": 133001,
+    "image_id": "COCO_val2014_000000000133.jpg",
+    "question": "Is this a child room?",
+    "answer": "yes"
+  },
+  {
+    "question_id": 133002,
+    "image_id": "COCO_val2014_000000000133.jpg",
+    "question": "What size mattress would you need for this bed?",
+    "answer": "twin"
+  },
+  {
+    "question_id": 131207000,
+    "image_id": "COCO_val2014_000000131207.jpg",
+    "question": "How many birds?",
+    "answer": "2"
+  },
+  {
+    "question_id": 131207001,
+    "image_id": "COCO_val2014_000000131207.jpg",
+    "question": "How many birds can be seen?",
+    "answer": "2"
+  },
+  {
+    "question_id": 131207002,
+    "image_id": "COCO_val2014_000000131207.jpg",
+    "question": "Are the birds legs touching the water?",
+    "answer": "no"
+  },
+  {
+    "question_id": 131207003,
+    "image_id": "COCO_val2014_000000131207.jpg",
+    "question": "Does the water look calm?",
+    "answer": "yes"
+  },
+  {
+    "question_id": 131207004,
+    "image_id": "COCO_val2014_000000131207.jpg",
+    "question": "What color are the birds?",
+    "answer": "white"
+  },
+  {
+    "question_id": 131207005,
+    "image_id": "COCO_val2014_000000131207.jpg",
+    "question": "What kind of birds are these?",
+    "answer": "crane"
+  },
+  {
+    "question_id": 131207006,
+    "image_id": "COCO_val2014_000000131207.jpg",
+    "question": "What color is the bench?",
+    "answer": "brown"
+  },
+  {
+    "question_id": 131207007,
+    "image_id": "COCO_val2014_000000131207.jpg",
+    "question": "Are this flamingos?",
+    "answer": "no"
+  },
+  {
+    "question_id": 136000,
+    "image_id": "COCO_val2014_000000000136.jpg",
+    "question": "Is this in a museum?",
+    "answer": "no"
+  },
+  {
+    "question_id": 136001,
+    "image_id": "COCO_val2014_000000000136.jpg",
+    "question": "How many animals are in the picture?",
+    "answer": "2"
+  },
+  {
+    "question_id": 136002,
+    "image_id": "COCO_val2014_000000000136.jpg",
+    "question": "What kind of animal is shown?",
+    "answer": "giraffe"
+  },
+  {
+    "question_id": 139000,
+    "image_id": "COCO_val2014_000000000139.jpg",
+    "question": "What is the woman in the room doing?",
+    "answer": "talking"
+  },
+  {
+    "question_id": 139001,
+    "image_id": "COCO_val2014_000000000139.jpg",
+    "question": "How many yellow vases?",
+    "answer": "1"
+  },
+  {
+    "question_id": 139002,
+    "image_id": "COCO_val2014_000000000139.jpg",
+    "question": "What color is the floor?",
+    "answer": "brown"
+  },
+  {
+    "question_id": 139003,
+    "image_id": "COCO_val2014_000000000139.jpg",
+    "question": "What color is the flower?",
+    "answer": "pink"
+  },
+  {
+    "question_id": 262284000,
+    "image_id": "COCO_val2014_000000262284.jpg",
+    "question": "How many sets of doors are open?",
+    "answer": "1"
+  },
+  {
+    "question_id": 262284001,
+    "image_id": "COCO_val2014_000000262284.jpg",
+    "question": "What is this?",
+    "answer": "shower"
+  },
+  {
+    "question_id": 262284002,
+    "image_id": "COCO_val2014_000000262284.jpg",
+    "question": "Is the floor tilted?",
+    "answer": "no"
+  },
+  {
+    "question_id": 262284003,
+    "image_id": "COCO_val2014_000000262284.jpg",
+    "question": "What room is this?",
+    "answer": "bathroom"
+  },
+  {
+    "question_id": 143000,
+    "image_id": "COCO_val2014_000000000143.jpg",
+    "question": "What color is the tip of the birds' tails?",
+    "answer": "yellow"
+  },
+  {
+    "question_id": 143001,
+    "image_id": "COCO_val2014_000000000143.jpg",
+    "question": "How many birds are in the tree?",
+    "answer": "8"
+  },
+  {
+    "question_id": 143002,
+    "image_id": "COCO_val2014_000000000143.jpg",
+    "question": "Who many birds are black?",
+    "answer": "0"
+  },
+  {
+    "question_id": 240323000,
+    "image_id": "COCO_val2014_000000240323.jpg",
+    "question": "Is there meat on this plate?",
+    "answer": "yes"
+  },
+  {
+    "question_id": 240323001,
+    "image_id": "COCO_val2014_000000240323.jpg",
+    "question": "Is this a vegetarian meal?",
+    "answer": "no"
+  },
+  {
+    "question_id": 240323002,
+    "image_id": "COCO_val2014_000000240323.jpg",
+    "question": "What is the green fruit called?",
+    "answer": "avocado"
+  },
+  {
+    "question_id": 524436000,
+    "image_id": "COCO_val2014_000000524436.jpg",
+    "question": "Is there a woman sitting on this bench??",
+    "answer": "yes"
+  },
+  {
+    "question_id": 524436001,
+    "image_id": "COCO_val2014_000000524436.jpg",
+    "question": "Where are they sitting?",
+    "answer": "bench"
+  },
+  {
+    "question_id": 524436002,
+    "image_id": "COCO_val2014_000000524436.jpg",
+    "question": "Are there cars in the picture?",
+    "answer": "yes"
+  },
+  {
+    "question_id": 524436003,
+    "image_id": "COCO_val2014_000000524436.jpg",
+    "question": "What is the woman sitting on?",
+    "answer": "bench"
+  },
+  {
+    "question_id": 524436004,
+    "image_id": "COCO_val2014_000000524436.jpg",
+    "question": "Is it raining?",
+    "answer": "no"
+  },
+  {
+    "question_id": 524436005,
+    "image_id": "COCO_val2014_000000524436.jpg",
+    "question": "Are these two people a couple?",
+    "answer": "yes"
+  },
+  {
+    "question_id": 393372000,
+    "image_id": "COCO_val2014_000000393372.jpg",
+    "question": "Is her hair blue?",
+    "answer": "yes"
+  },
+  {
+    "question_id": 393372001,
+    "image_id": "COCO_val2014_000000393372.jpg",
+    "question": "Can her eyes be seen?",
+    "answer": "yes"
+  },
+  {
+    "question_id": 393372002,
+    "image_id": "COCO_val2014_000000393372.jpg",
+    "question": "Is she wearing long sleeves?",
+    "answer": "yes"
+  },
+  {
+    "question_id": 393372003,
+    "image_id": "COCO_val2014_000000393372.jpg",
+    "question": "What color is the wig?",
+    "answer": "purple"
+  },
+  {
+    "question_id": 393372004,
+    "image_id": "COCO_val2014_000000393372.jpg",
+    "question": "Is the girl smiling?",
+    "answer": "no"
+  },
+  {
+    "question_id": 393372005,
+    "image_id": "COCO_val2014_000000393372.jpg",
+    "question": "Is this a male or female?",
+    "answer": "female"
+  },
+  {
+    "question_id": 393372006,
+    "image_id": "COCO_val2014_000000393372.jpg",
+    "question": "Is this a man or woman?",
+    "answer": "woman"
+  },
+  {
+    "question_id": 393372007,
+    "image_id": "COCO_val2014_000000393372.jpg",
+    "question": "What facial piercing does the girl have?",
+    "answer": "none"
+  },
+  {
+    "question_id": 393372008,
+    "image_id": "COCO_val2014_000000393372.jpg",
+    "question": "Which  ear is pierced?",
+    "answer": "right"
+  },
+  {
+    "question_id": 393372009,
+    "image_id": "COCO_val2014_000000393372.jpg",
+    "question": "Does the woman look happy?",
+    "answer": "no"
+  },
+  {
+    "question_id": 393372010,
+    "image_id": "COCO_val2014_000000393372.jpg",
+    "question": "What color is her hair?",
+    "answer": "blue"
+  },
+  {
+    "question_id": 393372011,
+    "image_id": "COCO_val2014_000000393372.jpg",
+    "question": "What type of shirt is the girl wearing?",
+    "answer": "button up"
+  },
+  {
+    "question_id": 393372012,
+    "image_id": "COCO_val2014_000000393372.jpg",
+    "question": "What color is her eyes?",
+    "answer": "blue"
+  },
+  {
+    "question_id": 393372013,
+    "image_id": "COCO_val2014_000000393372.jpg",
+    "question": "What color hair does the woman have?",
+    "answer": "purple"
+  },
+  {
+    "question_id": 393372014,
+    "image_id": "COCO_val2014_000000393372.jpg",
+    "question": "What about this man's appearance might bother a conservative employer?",
+    "answer": "blue hair"
+  },
+  {
+    "question_id": 393372015,
+    "image_id": "COCO_val2014_000000393372.jpg",
+    "question": "Is the woman's hair straight or curly?",
+    "answer": "straight"
+  },
+  {
+    "question_id": 393372016,
+    "image_id": "COCO_val2014_000000393372.jpg",
+    "question": "Is this person only wearing a black shirt?",
+    "answer": "no"
+  },
+  {
+    "question_id": 393372017,
+    "image_id": "COCO_val2014_000000393372.jpg",
+    "question": "Is the woman looking at the camera?",
+    "answer": "yes"
+  },
+  {
+    "question_id": 393372018,
+    "image_id": "COCO_val2014_000000393372.jpg",
+    "question": "Is the girl's part in her hair even?",
+    "answer": "yes"
+  },
+  {
+    "question_id": 393372019,
+    "image_id": "COCO_val2014_000000393372.jpg",
+    "question": "Does the person have any facial piercings?",
+    "answer": "no"
+  },
+  {
+    "question_id": 393372020,
+    "image_id": "COCO_val2014_000000393372.jpg",
+    "question": "What is her expression?",
+    "answer": "serious"
+  },
+  {
+    "question_id": 393372021,
+    "image_id": "COCO_val2014_000000393372.jpg",
+    "question": "Is the girl funny?",
+    "answer": "no"
+  },
+  {
+    "question_id": 393372022,
+    "image_id": "COCO_val2014_000000393372.jpg",
+    "question": "Is cleavage visible?",
+    "answer": "no"
+  }
+]

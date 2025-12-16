@@ -1,0 +1,25 @@
+{
+    "search": {
+        "img_size": 64,
+        "batch_size": 16,
+        "epochs": 1,
+        "lr_model": 0.001,
+        "lr_arch": 0.0003,
+        "weight_decay": 0.05,
+        "lambdas": {
+            "lambda_flops": 0.05,
+            "lambda_latency": 0.0,
+            "lambda_params": 0.01,
+            "lambda_token_count": 0.02
+        }
+    },
+    "dataset": {
+        "train_ann": "train_vqa_formatted.json",
+        "val_ann": "val_vqa_formatted.json",
+        "img_dir": "/Users/adyashamishra/Documents/Enhanced-Neural-Architecture-Search-NAS/images"
+    },
+    "wandb": {
+        "project": "nas-llava",
+        "entity": "user"
+    }
+}

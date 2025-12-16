@@ -1,0 +1,23 @@
+
+search:
+  img_size: 224
+  batch_size: 16 # Small for memory
+  epochs: 50
+  lr_model: 0.001
+  lr_arch: 0.0003
+  weight_decay: 0.05
+  
+  lambdas:
+    lambda_flops: 0.05
+    lambda_latency: 0.0
+    lambda_params: 0.01
+    lambda_token_count: 0.02
+    
+dataset:
+  train_ann: "path/to/train.json"
+  val_ann: "path/to/val.json"
+  img_dir: "path/to/images"
+
+wandb:
+  project: "nas-llava"
+  entity: "user"
